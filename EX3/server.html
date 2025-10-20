@@ -1,0 +1,84 @@
+<!-- Write your code here -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Modern Design Studio</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; color: #333; background-color: #f8f9fa; }
+        .header { background-color: #007bff; color: white; padding: 15px 0; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); }
+        .menu { display: flex; justify-content: center; list-style: none; padding: 0; margin: 0; }
+        .menu a { text-decoration: none; color: white; padding: 10px 20px; font-weight: 600; transition: background-color 0.3s; }
+        .menu a:hover { background-color: #0056b3; border-radius: 5px; }
+        .content { max-width: 900px; margin: 50px auto; padding: 20px; background-color: white; border-radius: 8px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); text-align: center; }
+        h2 { color: #007bff; margin-bottom: 20px; }
+        p { line-height: 1.7; text-align: justify; margin-bottom: 20px; }
+        .service-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+            text-align: left;
+        }
+        .service-item {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 6px;
+            transition: box-shadow 0.3s;
+        }
+        .service-item:hover {
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+        .service-item h3 {
+            color: #28a745; 
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Our Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+        <h2>Our Core Services</h2>
+
+        <p>
+            We offer a full spectrum of creative services designed to build, enhance, and sustain your brand's presence across all platforms. Our services are categorized into three core areas: Digital, Branding, and Print.
+        </p>
+
+        <div class="service-list">
+            <div class="service-item">
+                <h3>Web Design & Development</h3>
+                <p>Building responsive, fast, and SEO-friendly websites using modern frameworks.</p>
+            </div>
+            <div class="service-item">
+                <h3>Brand Identity</h3>
+                <p>Developing logos, style guides, and comprehensive visual systems that define your brand.</p>
+            </div>
+            <div class="service-item">
+                <h3>Digital Marketing</h3>
+                <p>Creating content strategies, social media campaigns, and targeted advertising.</p>
+            </div>
+            <div class="service-item">
+                <h3>UI/UX Design</h3>
+                <p>Focusing on user-centered design to ensure your digital products are intuitive and enjoyable.</p>
+            </div>
+        </div>
+        
+        <p style="text-align: center; margin-top: 40px;">
+            <a href="contact.html" style="color: #007bff; text-decoration: none; font-weight: bold;">Contact us</a> to get a customized quote for your project.
+        </p>
+    </div>
+
+</body>
+</html>
